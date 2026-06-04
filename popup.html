@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Summify</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🧠 Summify</h1>
+
+    <select id="mode">
+      <option value="short">Short Summary</option>
+      <option value="detailed">Detailed Summary</option>
+      <option value="bullets">Bullet Points</option>
+    </select>
+
+    <button id="summarizeBtn">
+      Summarize This Page
+    </button>
+
+    <div id="loader" class="hidden"></div>
+
+    <div id="result">
+      <p id="summaryText"></p>
+    </div>
+
+    <button id="copyBtn" class="hidden">
+      Copy Summary
+    </button>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

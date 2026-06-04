@@ -1,0 +1,1 @@
+document.body.innerText.substring(0, 12000);
